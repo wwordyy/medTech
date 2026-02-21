@@ -1,0 +1,24 @@
+.page-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+.page-card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.page-icon {
+  font-size: 1.5rem;
+}
+
+.page-card-header h2 {
+  margin: 0;
+  font-size: 1.35rem;
+  color: #1e293b;
+}
